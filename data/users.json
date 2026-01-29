@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "name": "Nguyễn Văn A",
+        "username": "nguyenvana",
+        "password": "123456",
+        "email": "a@gmail.com",
+        "phone": "0909123456",
+        "is_admin": true
+    },
+    {
+        "id": 2,
+        "name": "Trần Thị B",
+        "username": "tranthib",
+        "password": "12345678@sa",
+        "email": "b@gmail.com",
+        "phone": "0909345678",
+        "is_admin": false
+    },
+    {
+        "id": 3,
+        "name": "Lê Văn C",
+        "username": "levanc",
+        "password": "abc123",
+        "email": "c@gmail.com",
+        "phone": "0911122233",
+        "is_admin": false
+    },
+    {
+        "id": 4,
+        "name": "Phạm Thị D",
+        "username": "phamthid",
+        "password": "pass789",
+        "email": "d@gmail.com",
+        "phone": "0909988776",
+        "is_admin": false
+    },
+    {
+        "id": "BNTR6U0U",
+        "name": "vo hoang tien",
+        "username": "tien123",
+        "password": "Tien@123",
+        "email": "a@gmail.com",
+        "phone": "0563461938",
+        "is_admin": false
+    },
+    {
+        "id": "Y9GEOOV1",
+        "name": "Vo Hoang Tien",
+        "username": "tien1234",
+        "password": "Ti@2345678",
+        "email": "a@mail.com",
+        "phone": "0102022222",
+        "is_admin": false
+    },
+    {
+        "id": "LASQWH6E",
+        "name": "Trần văn Tiến",
+        "username": "tien1237",
+        "password": "Tm@123345678",
+        "email": "a@gmail.com",
+        "phone": "0770707777",
+        "is_admin": false
+    }
+]

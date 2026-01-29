@@ -1,0 +1,65 @@
+[
+    {
+        "user_id": 2,
+        "order_id": "E1BQFU2F",
+        "delivery_id": "4SZNVGTX",
+        "order_date": "2025-05-29",
+        "customer_name": "Trần Thị B",
+        "customer_phone": "0909345678",
+        "customer_address": "dong thap",
+        "customer_note": "khong",
+        "total_amount": 13490000.0,
+        "products": [
+            {
+                "product_id": "6E4VC939",
+                "product_name": "Carrier  Inverter 1.5 Hp 42XIT012 - Thương Hiệu Mỹ",
+                "price": 13490000.0,
+                "quantity": 1,
+                "amount": 13490000.0
+            }
+        ],
+        "status": "Đang giao hàng"
+    },
+    {
+        "user_id": 2,
+        "order_id": "WTRB8G36",
+        "delivery_id": "1ILN3FNX",
+        "order_date": "2025-06-04",
+        "customer_name": "Trần Thị B",
+        "customer_phone": "0909345678",
+        "customer_address": "m",
+        "customer_note": "m",
+        "total_amount": 799000.0,
+        "products": [
+            {
+                "product_id": "U4OX8VNJ",
+                "product_name": "Daewoo  Bếp Từ Đơn DWI-1505B",
+                "price": 799000.0,
+                "quantity": 1,
+                "amount": 799000.0
+            }
+        ],
+        "status": "Đang giao hàng"
+    },
+    {
+        "user_id": 2,
+        "order_id": "84NPBREX",
+        "delivery_id": "JAZ94SXR",
+        "order_date": "2025-06-04",
+        "customer_name": "Trần Thị B",
+        "customer_phone": "0909345678",
+        "customer_address": "140 Lê Trọng Tấn",
+        "customer_note": "",
+        "total_amount": 7390000.0,
+        "products": [
+            {
+                "product_id": "ZTW5RFQZ",
+                "product_name": "Panasonic  Máy Lọc Nước RO TK-CA811K-VN - Malaysia",
+                "price": 7390000.0,
+                "quantity": 1,
+                "amount": 7390000.0
+            }
+        ],
+        "status": "Đang giao hàng"
+    }
+]

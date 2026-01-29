@@ -1,0 +1,26 @@
+[
+    {
+        "delivery_id": "4SZNVGTX",
+        "delivery_name": "Trần Thị B",
+        "delivery_date": "2025-05-29",
+        "delivery_status": "Đã hủy"
+    },
+    {
+        "delivery_id": "1ILN3FNX",
+        "delivery_name": "Trần Thị B",
+        "delivery_date": "2025-06-04",
+        "delivery_status": "Đang giao hàng"
+    },
+    {
+        "delivery_id": "KB8XJQXS",
+        "delivery_name": "Trần văn Tiến",
+        "delivery_date": "2025-06-04",
+        "delivery_status": "Đang giao hàng"
+    },
+    {
+        "delivery_id": "JAZ94SXR",
+        "delivery_name": "Trần Thị B",
+        "delivery_date": "2025-06-04",
+        "delivery_status": "Đang giao hàng"
+    }
+]

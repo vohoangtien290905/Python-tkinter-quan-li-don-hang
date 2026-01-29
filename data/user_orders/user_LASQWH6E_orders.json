@@ -1,0 +1,23 @@
+[
+    {
+        "user_id": "LASQWH6E",
+        "order_id": "5L0RK5N3",
+        "delivery_id": "KB8XJQXS",
+        "order_date": "2025-06-04",
+        "customer_name": "Trần văn Tiến",
+        "customer_phone": "0770707777",
+        "customer_address": "Đồng Tháp",
+        "customer_note": "nhẹ tay",
+        "total_amount": 7390000.0,
+        "products": [
+            {
+                "product_id": "GBR4RZT4",
+                "product_name": "Panasonic  Máy Lọc Nước RO TK-CA811K-VN - Malaysia",
+                "price": 7390000.0,
+                "quantity": 1,
+                "amount": 7390000.0
+            }
+        ],
+        "status": "Đang giao hàng"
+    }
+]
